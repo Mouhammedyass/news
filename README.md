@@ -23,13 +23,6 @@ A clean and responsive mobile application built with **Flutter** that delivers r
 * **URL Launcher:** [`url_launcher`](https://pub.dev/packages/url_launcher) (External links redirection)
 * **State Management:** [Provider](https://pub.dev/packages/provider) (Managing app state, loading indicators, and refresh logic)
 
----
-
-## 📸 Screenshots
-
-*(Add 2-3 screenshots of your app screens here)*
-
----
 
 ## 🚀 Quick Start
 
