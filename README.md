@@ -28,7 +28,7 @@ A clean and responsive mobile application built with **Flutter** that delivers r
 
 ```bash
 git clone [https://github.com/Mouhammedyass/news.git](https://github.com/Mouhammedyass/news.git)
-cd News-App
+cd news
 flutter pub get
 flutter run
 ```
